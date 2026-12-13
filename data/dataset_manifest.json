@@ -1,0 +1,73 @@
+{
+  "candidate_sampling": {
+    "beta_domain": [
+      0.0,
+      3.141592653589793
+    ],
+    "gamma_scaled_domain": [
+      0.0,
+      6.283185307179586
+    ],
+    "gamma_transform": "gamma = gamma_scaled / mean_edge_weight",
+    "method": "sobol_scrambled",
+    "seed": 42
+  },
+  "created_utc": "2026-12-13T18:45:48.610840Z",
+  "environment_versions": {
+    "graphpilot": "0.1.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "platform": "macOS-15.7.9-arm64-arm-64bit-Mach-O",
+    "python": "3.13.5",
+    "qiskit": "2.6.3",
+    "qiskit_aer": "0.18.4",
+    "scipy": "1.18.1"
+  },
+  "exclusions": [
+    {
+      "family": "watts_strogatz",
+      "graph_id": "7ad5e462d10fdd8943e043ef2f41c0c5b77c88fc001990a27bb4738cad419360",
+      "reason": "duplicate_fingerprint",
+      "seed": 4000
+    },
+    {
+      "family": "random_regular",
+      "graph_id": "7ad5e462d10fdd8943e043ef2f41c0c5b77c88fc001990a27bb4738cad419360",
+      "reason": "duplicate_fingerprint",
+      "seed": 6000
+    }
+  ],
+  "family_counts": {
+    "barabasi_albert": 10,
+    "cycle": 10,
+    "erdos_renyi": 10,
+    "path": 10,
+    "random_regular": 10,
+    "watts_strogatz": 10
+  },
+  "graph_seed_base": 1000,
+  "graphpilot_version": "0.1.0",
+  "ledger_path": "data/qaoa_parameter_evaluations.jsonl",
+  "n_candidates_per_graph": 32,
+  "n_evaluations_written": 1920,
+  "n_unique_graphs": 60,
+  "n_unweighted_graphs": 30,
+  "n_weighted_graphs": 30,
+  "node_size_distribution": {
+    "10": 6,
+    "11": 6,
+    "12": 6,
+    "4": 6,
+    "5": 6,
+    "6": 7,
+    "7": 7,
+    "8": 9,
+    "9": 7
+  },
+  "record_type": "qaoa_parameter_evaluation",
+  "schema_version": "1.0.0",
+  "simulator": {
+    "mode": "ideal",
+    "qaoa_p": 1
+  }
+}

@@ -1,0 +1,40 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing & packaging artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# macOS metadata
+.DS_Store
+
+# IDE / local editor files
+.vscode/
+.idea/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Node / frontend dependencies & build outputs
+node_modules/
+frontend/dist/
+coverage/
+*.log
+
+# Browser automation artifacts
+playwright-report/
+test-results/

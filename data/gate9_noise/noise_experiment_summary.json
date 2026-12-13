@@ -1,0 +1,99 @@
+{
+  "created_utc": "2026-12-13T19:21:06.468064Z",
+  "graphs_per_family": 3,
+  "is_hardware_result": false,
+  "n_graphs": 18,
+  "noise_parameters_are_illustrative": true,
+  "profiles": [
+    "low",
+    "moderate",
+    "high"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "shots_per_condition": 2048,
+  "summary_by_profile_and_condition": {
+    "high": {
+      "combined_noise": {
+        "mean_normalized_cut": 0.552246596023709,
+        "mean_optimal_probability": 0.1136158130787037,
+        "mean_relative_degradation": 0.1028448814303527,
+        "n_runs": 54
+      },
+      "gate_noise_only": {
+        "mean_normalized_cut": 0.5825202179393283,
+        "mean_optimal_probability": 0.14033564814814814,
+        "mean_relative_degradation": 0.05651438968908704,
+        "n_runs": 54
+      },
+      "ideal_sampled": {
+        "mean_normalized_cut": 0.6174786512173212,
+        "mean_optimal_probability": 0.1716579861111111,
+        "mean_relative_degradation": 0.002553498027729671,
+        "n_runs": 54
+      },
+      "readout_noise_only": {
+        "mean_normalized_cut": 0.5742154907202264,
+        "mean_optimal_probability": 0.12995515046296297,
+        "mean_relative_degradation": 0.06889769971831396,
+        "n_runs": 54
+      }
+    },
+    "low": {
+      "combined_noise": {
+        "mean_normalized_cut": 0.6020165289910795,
+        "mean_optimal_probability": 0.15601490162037038,
+        "mean_relative_degradation": 0.026401949084330512,
+        "n_runs": 54
+      },
+      "gate_noise_only": {
+        "mean_normalized_cut": 0.6103923569927887,
+        "mean_optimal_probability": 0.1647406684027778,
+        "mean_relative_degradation": 0.013521689826540435,
+        "n_runs": 54
+      },
+      "ideal_sampled": {
+        "mean_normalized_cut": 0.6174786512173212,
+        "mean_optimal_probability": 0.1716579861111111,
+        "mean_relative_degradation": 0.002553498027729671,
+        "n_runs": 54
+      },
+      "readout_noise_only": {
+        "mean_normalized_cut": 0.6085571381642653,
+        "mean_optimal_probability": 0.16219075520833334,
+        "mean_relative_degradation": 0.01621522603203114,
+        "n_runs": 54
+      }
+    },
+    "moderate": {
+      "combined_noise": {
+        "mean_normalized_cut": 0.5828050642139581,
+        "mean_optimal_probability": 0.1388527199074074,
+        "mean_relative_degradation": 0.05586356821982809,
+        "n_runs": 54
+      },
+      "gate_noise_only": {
+        "mean_normalized_cut": 0.6018195250729363,
+        "mean_optimal_probability": 0.15686487268518517,
+        "mean_relative_degradation": 0.026754237913267184,
+        "n_runs": 54
+      },
+      "ideal_sampled": {
+        "mean_normalized_cut": 0.6174786512173212,
+        "mean_optimal_probability": 0.1716579861111111,
+        "mean_relative_degradation": 0.002553498027729671,
+        "n_runs": 54
+      },
+      "readout_noise_only": {
+        "mean_normalized_cut": 0.5951822406529902,
+        "mean_optimal_probability": 0.14936885127314814,
+        "mean_relative_degradation": 0.0367636946537495,
+        "n_runs": 54
+      }
+    }
+  },
+  "total_comparison_records": 162
+}

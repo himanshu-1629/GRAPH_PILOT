@@ -1,0 +1,6054 @@
+{
+  "created_utc": "2026-12-13T18:51:07.212419Z",
+  "exclusions": [
+    {
+      "family": "watts_strogatz",
+      "graph_id": "883e04d831dfc5d01966f53fc69c26cdd5806f5e845a2fe1b9534d79c454eb89",
+      "reason": "duplicate_in_gate6",
+      "seed": 23000
+    },
+    {
+      "family": "watts_strogatz",
+      "graph_id": "883e04d831dfc5d01966f53fc69c26cdd5806f5e845a2fe1b9534d79c454eb89",
+      "reason": "duplicate_in_gate6",
+      "seed": 23001
+    },
+    {
+      "family": "watts_strogatz",
+      "graph_id": "7ad5e462d10fdd8943e043ef2f41c0c5b77c88fc001990a27bb4738cad419360",
+      "reason": "overlap_with_gate5",
+      "seed": 23002
+    },
+    {
+      "family": "watts_strogatz",
+      "graph_id": "9536cd6343df00865eaf4863f420d71d0ab0a741553f215639c9eeb0286863e4",
+      "reason": "overlap_with_gate5",
+      "seed": 23005
+    },
+    {
+      "family": "barabasi_albert",
+      "graph_id": "bac99962926189e3e5a7d90cfd7aaac9a6056f7c814f02872e424a81cb7cfeea",
+      "reason": "overlap_with_gate5",
+      "seed": 24000
+    },
+    {
+      "family": "random_regular",
+      "graph_id": "7ad5e462d10fdd8943e043ef2f41c0c5b77c88fc001990a27bb4738cad419360",
+      "reason": "overlap_with_gate5",
+      "seed": 25000
+    }
+  ],
+  "family_counts": {
+    "barabasi_albert": 10,
+    "cycle": 10,
+    "erdos_renyi": 10,
+    "path": 10,
+    "random_regular": 10,
+    "watts_strogatz": 10
+  },
+  "graphs": [
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 0.607832
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.859101
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.739152
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "config": {
+        "n_nodes": 4,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.25,
+        "density": 0.5,
+        "max_degree": 2,
+        "max_weight": 2.739152,
+        "mean_degree": 1.5,
+        "mean_weight": 1.7353616666666667,
+        "min_degree": 1,
+        "min_weight": 0.607832,
+        "n_components": 1,
+        "n_edges": 3,
+        "n_nodes": 4,
+        "std_weight": 0.8744959700918518,
+        "total_weight": 5.206085
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 5.206085,
+      "family": "path",
+      "graph_id": "53c7864ce356e2181833d670045c00fdb8eb7002243f9e6ad17dd467302e6633",
+      "seed": 20000
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.431045
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.997642
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.232011
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 2.797739
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "config": {
+        "n_nodes": 5,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.24,
+        "density": 0.4,
+        "max_degree": 2,
+        "max_weight": 2.797739,
+        "mean_degree": 1.6,
+        "mean_weight": 2.11460925,
+        "min_degree": 1,
+        "min_weight": 1.431045,
+        "n_components": 1,
+        "n_edges": 4,
+        "n_nodes": 5,
+        "std_weight": 0.4902527021059522,
+        "total_weight": 8.458437
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 8.458437,
+      "family": "path",
+      "graph_id": "c90dfc222ee044708f195301e1de8b6ce2ccdffbf558be227283cfc21af027dd",
+      "seed": 20001
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.795058
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.749114
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.250544
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.890973
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 2.929303
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "config": {
+        "n_nodes": 6,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.2222222222222222,
+        "density": 0.3333333333333333,
+        "max_degree": 2,
+        "max_weight": 2.929303,
+        "mean_degree": 1.6666666666666667,
+        "mean_weight": 2.3229984000000004,
+        "min_degree": 1,
+        "min_weight": 1.749114,
+        "n_components": 1,
+        "n_edges": 5,
+        "n_nodes": 6,
+        "std_weight": 0.4715261233105118,
+        "total_weight": 11.614992
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 11.614992,
+      "family": "path",
+      "graph_id": "46d8c4293cbc4f1bea374db37f5cdb64605b3d82f2f0d619314a5f9b4fe98b2e",
+      "seed": 20002
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.025382
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 0.954312
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.028988
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.18395
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 0.601774
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.38639
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "config": {
+        "n_nodes": 7,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.20408163265306126,
+        "density": 0.2857142857142857,
+        "max_degree": 2,
+        "max_weight": 2.028988,
+        "mean_degree": 1.7142857142857142,
+        "mean_weight": 1.1967993333333335,
+        "min_degree": 1,
+        "min_weight": 0.601774,
+        "n_components": 1,
+        "n_edges": 6,
+        "n_nodes": 7,
+        "std_weight": 0.4417553733846621,
+        "total_weight": 7.180796
+      },
+      "exact_normalized_optimum_reference_only": 1.0000000000000002,
+      "exact_optimum_reference_only": 7.180796000000001,
+      "family": "path",
+      "graph_id": "32520b29ff657b80277d285be1d45d50ea9f5749651e9e938c3955361dd435e5",
+      "seed": 20003
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 0.961024
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.388816
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 0.875901
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.465483
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 2.509949
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.24618
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 1.193126
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "config": {
+        "n_nodes": 8,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.1875,
+        "density": 0.25,
+        "max_degree": 2,
+        "max_weight": 2.509949,
+        "mean_degree": 1.75,
+        "mean_weight": 1.234354142857143,
+        "min_degree": 1,
+        "min_weight": 0.465483,
+        "n_components": 1,
+        "n_edges": 7,
+        "n_nodes": 8,
+        "std_weight": 0.5912699616055086,
+        "total_weight": 8.640479000000001
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 8.640479000000001,
+      "family": "path",
+      "graph_id": "cd20a882775e8ab410421fece762e83637af84d4f24ea409467a4f7d012db503",
+      "seed": 20004
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.251366
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.022126
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 0.866331
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.851518
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.720071
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.753815
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 0.911384
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 2.925749
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "config": {
+        "n_nodes": 9,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.1728395061728395,
+        "density": 0.2222222222222222,
+        "max_degree": 2,
+        "max_weight": 2.925749,
+        "mean_degree": 1.7777777777777777,
+        "mean_weight": 1.537795,
+        "min_degree": 1,
+        "min_weight": 0.851518,
+        "n_components": 1,
+        "n_edges": 8,
+        "n_nodes": 9,
+        "std_weight": 0.6742731587828483,
+        "total_weight": 12.30236
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 12.30236,
+      "family": "path",
+      "graph_id": "0d2356cb4e42a3231e08e0e39992e7f1abdbd0d2f46b2c0067fcd510ad9efdad",
+      "seed": 20005
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 0.745232
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.75933
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.747063
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 2.509595
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.68254
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.124716
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 2.876561
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 0.510208
+          },
+          {
+            "u": 8,
+            "v": 9,
+            "weight": 1.057322
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "config": {
+        "n_nodes": 10,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.16,
+        "density": 0.2,
+        "max_degree": 2,
+        "max_weight": 2.876561,
+        "mean_degree": 1.8,
+        "mean_weight": 1.556951888888889,
+        "min_degree": 1,
+        "min_weight": 0.510208,
+        "n_components": 1,
+        "n_edges": 9,
+        "n_nodes": 10,
+        "std_weight": 0.740329389739676,
+        "total_weight": 14.012567
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 14.012567,
+      "family": "path",
+      "graph_id": "7695496d1de558f994e9acd8c7ce7330fb1eccd428bd57ede9b8d3aa098230b2",
+      "seed": 20006
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.892856
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.020686
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.342829
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.536023
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.619243
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 0.662619
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 0.683964
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 2.121166
+          },
+          {
+            "u": 8,
+            "v": 9,
+            "weight": 2.601424
+          },
+          {
+            "u": 9,
+            "v": 10,
+            "weight": 0.904747
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "config": {
+        "n_nodes": 11,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.14876033057851237,
+        "density": 0.18181818181818182,
+        "max_degree": 2,
+        "max_weight": 2.892856,
+        "mean_degree": 1.8181818181818181,
+        "mean_weight": 1.6385557,
+        "min_degree": 1,
+        "min_weight": 0.662619,
+        "n_components": 1,
+        "n_edges": 10,
+        "n_nodes": 11,
+        "std_weight": 0.7761520504336827,
+        "total_weight": 16.385557
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 16.385557,
+      "family": "path",
+      "graph_id": "c2a3bf75400bfd2d386a59cb5c6171e3d2c9c7803ff0897067ebb4463c9447ce",
+      "seed": 20007
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.037907
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.145211
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.948993
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.642085
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.546751
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.89802
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 2.432907
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 0.638907
+          },
+          {
+            "u": 8,
+            "v": 9,
+            "weight": 1.899677
+          },
+          {
+            "u": 9,
+            "v": 10,
+            "weight": 0.535271
+          },
+          {
+            "u": 10,
+            "v": 11,
+            "weight": 0.718521
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "config": {
+        "n_nodes": 12,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.13888888888888887,
+        "density": 0.16666666666666666,
+        "max_degree": 2,
+        "max_weight": 2.432907,
+        "mean_degree": 1.8333333333333333,
+        "mean_weight": 1.3131136363636364,
+        "min_degree": 1,
+        "min_weight": 0.535271,
+        "n_components": 1,
+        "n_edges": 11,
+        "n_nodes": 12,
+        "std_weight": 0.6300347588757989,
+        "total_weight": 14.44425
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 14.44425,
+      "family": "path",
+      "graph_id": "d81af61da8303c5ab999a74793269b1349b93b16df14756b2745b7ac4d57b61e",
+      "seed": 20008
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 0.735048
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.815653
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.275121
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 2.758404
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 2.064247
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "config": {
+        "n_nodes": 6,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.2222222222222222,
+        "density": 0.3333333333333333,
+        "max_degree": 2,
+        "max_weight": 2.815653,
+        "mean_degree": 1.6666666666666667,
+        "mean_weight": 2.1296946,
+        "min_degree": 1,
+        "min_weight": 0.735048,
+        "n_components": 1,
+        "n_edges": 5,
+        "n_nodes": 6,
+        "std_weight": 0.7531647630144682,
+        "total_weight": 10.648473000000001
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 10.648473000000001,
+      "family": "path",
+      "graph_id": "c50c39e898d350347d30918636ebfa50b4b5fdc76090bb6e03cea36d5acdbc19",
+      "seed": 20009
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.995612
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 0.47319
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.288227
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 0.784289
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "config": {
+        "n_nodes": 4,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.6666666666666666,
+        "max_degree": 2,
+        "max_weight": 2.995612,
+        "mean_degree": 2.0,
+        "mean_weight": 1.6353295,
+        "min_degree": 2,
+        "min_weight": 0.47319,
+        "n_components": 1,
+        "n_edges": 4,
+        "n_nodes": 4,
+        "std_weight": 1.04301027984064,
+        "total_weight": 6.541318
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 6.541318,
+      "family": "cycle",
+      "graph_id": "596a610558625fc79addd3201e1341039b096bdb76a5e36eaf7d27fab628bae8",
+      "seed": 21000
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.393615
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.98605
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.951119
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.112815
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 2.644791
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "config": {
+        "n_nodes": 5,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.5,
+        "max_degree": 2,
+        "max_weight": 2.951119,
+        "mean_degree": 2.0,
+        "mean_weight": 2.4176779999999995,
+        "min_degree": 2,
+        "min_weight": 1.98605,
+        "n_components": 1,
+        "n_edges": 5,
+        "n_nodes": 5,
+        "std_weight": 0.3509879833760694,
+        "total_weight": 12.08839
+      },
+      "exact_normalized_optimum_reference_only": 0.8357059955875017,
+      "exact_optimum_reference_only": 10.10234,
+      "family": "cycle",
+      "graph_id": "3be0d52d24a0f49b43acfcc8cf1e210d196a08f0d9acbc7bf0b596004910b93a",
+      "seed": 21001
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.511543
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.460803
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.802408
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.695456
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.087421
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 0.673346
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "config": {
+        "n_nodes": 6,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.4,
+        "max_degree": 2,
+        "max_weight": 2.802408,
+        "mean_degree": 2.0,
+        "mean_weight": 1.7051628333333335,
+        "min_degree": 2,
+        "min_weight": 0.673346,
+        "n_components": 1,
+        "n_edges": 6,
+        "n_nodes": 6,
+        "std_weight": 0.7483596316752653,
+        "total_weight": 10.230977
+      },
+      "exact_normalized_optimum_reference_only": 1.0000000000000002,
+      "exact_optimum_reference_only": 10.230977000000001,
+      "family": "cycle",
+      "graph_id": "a045ecccd0b8b75cfc4670529e1301c4610a937d131c9b67111ad8debd8a567e",
+      "seed": 21002
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.314149
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.963114
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.772723
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.241656
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.740232
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 0.896674
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.857076
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "config": {
+        "n_nodes": 7,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.3333333333333333,
+        "max_degree": 2,
+        "max_weight": 2.772723,
+        "mean_degree": 2.0,
+        "mean_weight": 1.6836605714285713,
+        "min_degree": 2,
+        "min_weight": 0.740232,
+        "n_components": 1,
+        "n_edges": 7,
+        "n_nodes": 7,
+        "std_weight": 0.6815452123830413,
+        "total_weight": 11.785624
+      },
+      "exact_normalized_optimum_reference_only": 0.9371919552159478,
+      "exact_optimum_reference_only": 11.045392,
+      "family": "cycle",
+      "graph_id": "c160dc294f9526348775ded7103f2a287e9dd90c579feae1afb1ac46f690a746",
+      "seed": 21003
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.219199
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 1.61175
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.991435
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.165689
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 2.707379
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.10529
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 0.995351
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 0.955825
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "config": {
+        "n_nodes": 8,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.2857142857142857,
+        "max_degree": 2,
+        "max_weight": 2.991435,
+        "mean_degree": 2.0,
+        "mean_weight": 1.84398975,
+        "min_degree": 2,
+        "min_weight": 0.955825,
+        "n_components": 1,
+        "n_edges": 8,
+        "n_nodes": 8,
+        "std_weight": 0.7428812961009905,
+        "total_weight": 14.751918
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 14.751918,
+      "family": "cycle",
+      "graph_id": "8b90f6d3fc7e458094d3cff146c95445183f2b82e4b2a0e98eee2ef57f9a39c1",
+      "seed": 21004
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.118652
+          },
+          {
+            "u": 0,
+            "v": 8,
+            "weight": 2.29947
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.01509
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.302937
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.791772
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 2.611073
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 2.873782
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 0.859216
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 2.103848
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "config": {
+        "n_nodes": 9,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.25,
+        "max_degree": 2,
+        "max_weight": 2.873782,
+        "mean_degree": 2.0,
+        "mean_weight": 1.9973155555555553,
+        "min_degree": 2,
+        "min_weight": 0.859216,
+        "n_components": 1,
+        "n_edges": 9,
+        "n_nodes": 9,
+        "std_weight": 0.5852119172186185,
+        "total_weight": 17.975839999999998
+      },
+      "exact_normalized_optimum_reference_only": 0.9522016217322808,
+      "exact_optimum_reference_only": 17.116624,
+      "family": "cycle",
+      "graph_id": "d1ac4a9db9f7f5b144c422a59fb0ab18983cbaa552b758630d67a0c4f1cac3a1",
+      "seed": 21005
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.301504
+          },
+          {
+            "u": 0,
+            "v": 9,
+            "weight": 2.699402
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.10009
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.526065
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.657918
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 2.131881
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.665364
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 0.888479
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 0.453383
+          },
+          {
+            "u": 8,
+            "v": 9,
+            "weight": 0.712249
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "config": {
+        "n_nodes": 10,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.2222222222222222,
+        "max_degree": 2,
+        "max_weight": 2.699402,
+        "mean_degree": 2.0,
+        "mean_weight": 1.6136335000000002,
+        "min_degree": 2,
+        "min_weight": 0.453383,
+        "n_components": 1,
+        "n_edges": 10,
+        "n_nodes": 10,
+        "std_weight": 0.7553846139705587,
+        "total_weight": 16.136335
+      },
+      "exact_normalized_optimum_reference_only": 1.0000000000000002,
+      "exact_optimum_reference_only": 16.136335000000003,
+      "family": "cycle",
+      "graph_id": "c040bfdd9c0036cab2f2c3ba91ff598e1345b91bcd19e6c700b55787826ea74b",
+      "seed": 21006
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.347477
+          },
+          {
+            "u": 0,
+            "v": 10,
+            "weight": 0.564473
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.003926
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.739529
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.903565
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.368809
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 2.881391
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 1.222746
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 1.903467
+          },
+          {
+            "u": 8,
+            "v": 9,
+            "weight": 1.751027
+          },
+          {
+            "u": 9,
+            "v": 10,
+            "weight": 1.585088
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "config": {
+        "n_nodes": 11,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.2,
+        "max_degree": 2,
+        "max_weight": 2.881391,
+        "mean_degree": 2.0,
+        "mean_weight": 1.7519543636363635,
+        "min_degree": 2,
+        "min_weight": 0.564473,
+        "n_components": 1,
+        "n_edges": 11,
+        "n_nodes": 11,
+        "std_weight": 0.5724492339008638,
+        "total_weight": 19.271498
+      },
+      "exact_normalized_optimum_reference_only": 0.9707094383633279,
+      "exact_optimum_reference_only": 18.707024999999998,
+      "family": "cycle",
+      "graph_id": "d0e7b8a469bb7fdbdc4d712bb814bb39ce0255f2cc88a7f3939791855fc3a00f",
+      "seed": 21007
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.776211
+          },
+          {
+            "u": 0,
+            "v": 11,
+            "weight": 1.951235
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.745546
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.880224
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 2.127865
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 2.683444
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 0.583986
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 2.42925
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 1.748153
+          },
+          {
+            "u": 8,
+            "v": 9,
+            "weight": 2.423358
+          },
+          {
+            "u": 9,
+            "v": 10,
+            "weight": 0.767972
+          },
+          {
+            "u": 10,
+            "v": 11,
+            "weight": 1.524963
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "config": {
+        "n_nodes": 12,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.18181818181818182,
+        "max_degree": 2,
+        "max_weight": 2.880224,
+        "mean_degree": 2.0,
+        "mean_weight": 2.05351725,
+        "min_degree": 2,
+        "min_weight": 0.583986,
+        "n_components": 1,
+        "n_edges": 12,
+        "n_nodes": 12,
+        "std_weight": 0.7393777755231226,
+        "total_weight": 24.642207
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 24.642207,
+      "family": "cycle",
+      "graph_id": "80637f8860d50367a1949c125efec554d6a57e4a81e6860601f834cfdf4d5e41",
+      "seed": 21008
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.450197
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 2.877232
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.945284
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 0.441052
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.761963
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.933283
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.138801
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 2.432307
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "config": {
+        "n_nodes": 8,
+        "weight_high": 3.0,
+        "weight_low": 0.4,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.2857142857142857,
+        "max_degree": 2,
+        "max_weight": 2.877232,
+        "mean_degree": 2.0,
+        "mean_weight": 1.7475148749999998,
+        "min_degree": 2,
+        "min_weight": 0.441052,
+        "n_components": 1,
+        "n_edges": 8,
+        "n_nodes": 8,
+        "std_weight": 0.7057627037938172,
+        "total_weight": 13.980119
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 13.980119,
+      "family": "cycle",
+      "graph_id": "20599e515adf5509f58efd8d8233b47573308db2d6cf970ae6f37c4e4f4a3438",
+      "seed": 21009
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "config": {
+        "n_nodes": 4,
+        "p": 0.4,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.5833333333333334,
+        "degree_variance": 0.5,
+        "density": 0.6666666666666666,
+        "max_degree": 3,
+        "max_weight": 1.0,
+        "mean_degree": 2.0,
+        "mean_weight": 1.0,
+        "min_degree": 1,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 4,
+        "n_nodes": 4,
+        "std_weight": 0.0,
+        "total_weight": 4.0
+      },
+      "exact_normalized_optimum_reference_only": 0.75,
+      "exact_optimum_reference_only": 3.0,
+      "family": "erdos_renyi",
+      "graph_id": "883e04d831dfc5d01966f53fc69c26cdd5806f5e845a2fe1b9534d79c454eb89",
+      "seed": 22000
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.075352
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.730777
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.282196
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.551304
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 0.939627
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "config": {
+        "n_nodes": 5,
+        "p": 0.55,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.4666666666666667,
+        "degree_variance": 0.4,
+        "density": 0.5,
+        "max_degree": 3,
+        "max_weight": 2.075352,
+        "mean_degree": 2.0,
+        "mean_weight": 1.5158512,
+        "min_degree": 1,
+        "min_weight": 0.939627,
+        "n_components": 1,
+        "n_edges": 5,
+        "n_nodes": 5,
+        "std_weight": 0.3865540652707717,
+        "total_weight": 7.579256
+      },
+      "exact_normalized_optimum_reference_only": 0.8760264859769877,
+      "exact_optimum_reference_only": 6.639629,
+      "family": "erdos_renyi",
+      "graph_id": "dd737e7a8c9fffd1ec00d7dd9d97911086df79b89390d7389d7a592b9f58d841",
+      "seed": 22001
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "config": {
+        "n_nodes": 6,
+        "p": 0.7,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.9333333333333332,
+        "degree_variance": 0.22222222222222224,
+        "density": 0.9333333333333333,
+        "max_degree": 5,
+        "max_weight": 1.0,
+        "mean_degree": 4.666666666666667,
+        "mean_weight": 1.0,
+        "min_degree": 4,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 14,
+        "n_nodes": 6,
+        "std_weight": 0.0,
+        "total_weight": 14.0
+      },
+      "exact_normalized_optimum_reference_only": 0.6428571428571429,
+      "exact_optimum_reference_only": 9.0,
+      "family": "erdos_renyi",
+      "graph_id": "fa3328e6ab8251aaba0e308ef9c217ae0991d28db7568014215ed8b964c3e776",
+      "seed": 22002
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.870331
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.076945
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.706184
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 2.253208
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.56236
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.651631
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 2.409741
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.47491
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.113657
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 1.496639
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.49051
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "config": {
+        "n_nodes": 7,
+        "p": 0.4,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.5238095238095238,
+        "degree_variance": 1.5510204081632655,
+        "density": 0.5238095238095238,
+        "max_degree": 5,
+        "max_weight": 2.47491,
+        "mean_degree": 3.142857142857143,
+        "mean_weight": 1.7369196363636363,
+        "min_degree": 1,
+        "min_weight": 1.076945,
+        "n_components": 1,
+        "n_edges": 11,
+        "n_nodes": 7,
+        "std_weight": 0.453555234250526,
+        "total_weight": 19.106116
+      },
+      "exact_normalized_optimum_reference_only": 0.8398942516626613,
+      "exact_optimum_reference_only": 16.047117,
+      "family": "erdos_renyi",
+      "graph_id": "c8bba1c9d84c3c24e5e59328e7c239b1211419933693906fa246fc2b0e8a912b",
+      "seed": 22003
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "config": {
+        "n_nodes": 8,
+        "p": 0.55,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.625,
+        "degree_variance": 1.1875,
+        "density": 0.6071428571428571,
+        "max_degree": 6,
+        "max_weight": 1.0,
+        "mean_degree": 4.25,
+        "mean_weight": 1.0,
+        "min_degree": 2,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 17,
+        "n_nodes": 8,
+        "std_weight": 0.0,
+        "total_weight": 17.0
+      },
+      "exact_normalized_optimum_reference_only": 0.7058823529411765,
+      "exact_optimum_reference_only": 12.0,
+      "family": "erdos_renyi",
+      "graph_id": "2826a06cc11d0c37be9d94e7bf360a4d740044788549f356d87dfb55ac7f04ce",
+      "seed": 22004
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 0.584635
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 2.193116
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 1.676407
+          },
+          {
+            "u": 0,
+            "v": 8,
+            "weight": 1.259468
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.090266
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 0.621425
+          },
+          {
+            "u": 1,
+            "v": 8,
+            "weight": 2.036965
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 0.942189
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.963009
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 2.331861
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.467191
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.898931
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 2.467366
+          },
+          {
+            "u": 3,
+            "v": 6,
+            "weight": 0.500325
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 2.187234
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 0.92909
+          },
+          {
+            "u": 4,
+            "v": 7,
+            "weight": 1.838661
+          },
+          {
+            "u": 4,
+            "v": 8,
+            "weight": 0.710781
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 0.969012
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 1.237308
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 2.464728
+          },
+          {
+            "u": 6,
+            "v": 8,
+            "weight": 1.762649
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "config": {
+        "n_nodes": 9,
+        "p": 0.7,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.6174603174603175,
+        "degree_variance": 0.9876543209876544,
+        "density": 0.6111111111111112,
+        "max_degree": 7,
+        "max_weight": 2.467366,
+        "mean_degree": 4.888888888888889,
+        "mean_weight": 1.5060280454545456,
+        "min_degree": 4,
+        "min_weight": 0.500325,
+        "n_components": 1,
+        "n_edges": 22,
+        "n_nodes": 9,
+        "std_weight": 0.6336727431315486,
+        "total_weight": 33.132617
+      },
+      "exact_normalized_optimum_reference_only": 0.7273736330577206,
+      "exact_optimum_reference_only": 24.099791999999997,
+      "family": "erdos_renyi",
+      "graph_id": "9250be9f59df13636bf693081f7cfd004ee9be03126fda458f112442efa96637",
+      "seed": 22005
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 7,
+            "v": 9,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "config": {
+        "n_nodes": 10,
+        "p": 0.4,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.22999999999999998,
+        "degree_variance": 1.36,
+        "density": 0.35555555555555557,
+        "max_degree": 5,
+        "max_weight": 1.0,
+        "mean_degree": 3.2,
+        "mean_weight": 1.0,
+        "min_degree": 1,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 16,
+        "n_nodes": 10,
+        "std_weight": 0.0,
+        "total_weight": 16.0
+      },
+      "exact_normalized_optimum_reference_only": 0.8125,
+      "exact_optimum_reference_only": 13.0,
+      "family": "erdos_renyi",
+      "graph_id": "5cc38057031b332f63eefbd00f27938b1beaa3812d8db74537a39c47be47474d",
+      "seed": 22006
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.765133
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 0.774825
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 2.354052
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.49045
+          },
+          {
+            "u": 0,
+            "v": 9,
+            "weight": 2.257207
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 2.495006
+          },
+          {
+            "u": 1,
+            "v": 5,
+            "weight": 0.916714
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 1.273073
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 2.122208
+          },
+          {
+            "u": 1,
+            "v": 9,
+            "weight": 0.914214
+          },
+          {
+            "u": 1,
+            "v": 10,
+            "weight": 0.539542
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.496079
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.27941
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 1.790738
+          },
+          {
+            "u": 2,
+            "v": 8,
+            "weight": 1.866982
+          },
+          {
+            "u": 3,
+            "v": 6,
+            "weight": 1.959206
+          },
+          {
+            "u": 3,
+            "v": 7,
+            "weight": 2.348327
+          },
+          {
+            "u": 3,
+            "v": 8,
+            "weight": 0.976452
+          },
+          {
+            "u": 3,
+            "v": 10,
+            "weight": 1.248274
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 0.765676
+          },
+          {
+            "u": 4,
+            "v": 7,
+            "weight": 1.748446
+          },
+          {
+            "u": 4,
+            "v": 9,
+            "weight": 1.668315
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 2.396987
+          },
+          {
+            "u": 5,
+            "v": 8,
+            "weight": 1.509943
+          },
+          {
+            "u": 5,
+            "v": 9,
+            "weight": 2.390259
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 0.886513
+          },
+          {
+            "u": 6,
+            "v": 8,
+            "weight": 2.035606
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "config": {
+        "n_nodes": 11,
+        "p": 0.55,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.48398268398268396,
+        "degree_variance": 2.0826446280991733,
+        "density": 0.4909090909090909,
+        "max_degree": 7,
+        "max_weight": 2.495006,
+        "mean_degree": 4.909090909090909,
+        "mean_weight": 1.6025791481481482,
+        "min_degree": 2,
+        "min_weight": 0.539542,
+        "n_components": 1,
+        "n_edges": 27,
+        "n_nodes": 11,
+        "std_weight": 0.579754052204624,
+        "total_weight": 43.269637
+      },
+      "exact_normalized_optimum_reference_only": 0.7894044731644038,
+      "exact_optimum_reference_only": 34.157244999999996,
+      "family": "erdos_renyi",
+      "graph_id": "e5c61df7bd36778069b70b2a66453b30ebd7cad98619a53087f4387bb4325452",
+      "seed": 22007
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 7,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 7,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 8,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 8,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 9,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 10,
+            "v": 11,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "config": {
+        "n_nodes": 12,
+        "p": 0.7,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.7210978835978836,
+        "degree_variance": 2.388888888888889,
+        "density": 0.696969696969697,
+        "max_degree": 10,
+        "max_weight": 1.0,
+        "mean_degree": 7.666666666666667,
+        "mean_weight": 1.0,
+        "min_degree": 4,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 46,
+        "n_nodes": 12,
+        "std_weight": 0.0,
+        "total_weight": 46.0
+      },
+      "exact_normalized_optimum_reference_only": 0.6521739130434783,
+      "exact_optimum_reference_only": 30.0,
+      "family": "erdos_renyi",
+      "graph_id": "0cdb1307914fe0e4c7818caa7593aad29b1f96af9bf97f7a9204d4c7f8b89183",
+      "seed": 22008
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.426424
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.11202
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 2.258783
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 1.776863
+          },
+          {
+            "u": 0,
+            "v": 8,
+            "weight": 2.229555
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.14072
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.104192
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 0.9363
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.041487
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.893207
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 0.985341
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.33255
+          },
+          {
+            "u": 2,
+            "v": 8,
+            "weight": 1.89673
+          },
+          {
+            "u": 3,
+            "v": 7,
+            "weight": 0.97972
+          },
+          {
+            "u": 3,
+            "v": 8,
+            "weight": 0.653233
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.216062
+          },
+          {
+            "u": 4,
+            "v": 7,
+            "weight": 2.077719
+          },
+          {
+            "u": 4,
+            "v": 8,
+            "weight": 1.697792
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "config": {
+        "n_nodes": 9,
+        "p": 0.4,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.5529100529100529,
+        "degree_variance": 3.111111111111111,
+        "density": 0.5,
+        "max_degree": 7,
+        "max_weight": 2.258783,
+        "mean_degree": 4.0,
+        "mean_weight": 1.431038777777778,
+        "min_degree": 1,
+        "min_weight": 0.653233,
+        "n_components": 1,
+        "n_edges": 18,
+        "n_nodes": 9,
+        "std_weight": 0.47812484310603737,
+        "total_weight": 25.758698
+      },
+      "exact_normalized_optimum_reference_only": 0.787522723392308,
+      "exact_optimum_reference_only": 20.285559999999997,
+      "family": "erdos_renyi",
+      "graph_id": "c1310ea1202069c61a7bdfba32da5235fd40e2043eb52583c2ef43e238e54c15",
+      "seed": 22009
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "config": {
+        "k": 2,
+        "n_nodes": 4,
+        "p": 0.2,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.5833333333333334,
+        "degree_variance": 0.5,
+        "density": 0.6666666666666666,
+        "max_degree": 3,
+        "max_weight": 1.0,
+        "mean_degree": 2.0,
+        "mean_weight": 1.0,
+        "min_degree": 1,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 4,
+        "n_nodes": 4,
+        "std_weight": 0.0,
+        "total_weight": 4.0
+      },
+      "exact_normalized_optimum_reference_only": 0.75,
+      "exact_optimum_reference_only": 3.0,
+      "family": "watts_strogatz",
+      "graph_id": "0b50befda885e6a1a36baefe894d76f54fd4eef100eec0e642bb62d51fa6e047",
+      "seed": 23003
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.990218
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 0.61472
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 2.23504
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.83315
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.641462
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "config": {
+        "k": 2,
+        "n_nodes": 5,
+        "p": 0.45,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.4,
+        "density": 0.5,
+        "max_degree": 3,
+        "max_weight": 2.23504,
+        "mean_degree": 2.0,
+        "mean_weight": 1.462918,
+        "min_degree": 1,
+        "min_weight": 0.61472,
+        "n_components": 1,
+        "n_edges": 5,
+        "n_nodes": 5,
+        "std_weight": 0.6936164954566753,
+        "total_weight": 7.31459
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 7.31459,
+      "family": "watts_strogatz",
+      "graph_id": "c4af74d1fb1b884546721190f7f49acd976cc14b63e107b406ea776a35bedbeb",
+      "seed": 23004
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "config": {
+        "k": 2,
+        "n_nodes": 6,
+        "p": 0.2,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.6666666666666666,
+        "density": 0.4,
+        "max_degree": 3,
+        "max_weight": 1.0,
+        "mean_degree": 2.0,
+        "mean_weight": 1.0,
+        "min_degree": 1,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 6,
+        "n_nodes": 6,
+        "std_weight": 0.0,
+        "total_weight": 6.0
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 6.0,
+      "family": "watts_strogatz",
+      "graph_id": "c23599662e47bb6a9839f73a593483cc76a7dff2c94d8babccd4de127868f00b",
+      "seed": 23006
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.302497
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.337862
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.539427
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.333773
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.363104
+          },
+          {
+            "u": 1,
+            "v": 5,
+            "weight": 1.30515
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 1.37419
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 0.950233
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 1.772787
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.948278
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.283252
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.432281
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 2.446958
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 0.748291
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "config": {
+        "k": 4,
+        "n_nodes": 7,
+        "p": 0.45,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.47619047619047616,
+        "degree_variance": 0.2857142857142857,
+        "density": 0.6666666666666666,
+        "max_degree": 5,
+        "max_weight": 2.446958,
+        "mean_degree": 4.0,
+        "mean_weight": 1.3670059285714287,
+        "min_degree": 3,
+        "min_weight": 0.748291,
+        "n_components": 1,
+        "n_edges": 14,
+        "n_nodes": 7,
+        "std_weight": 0.38856957831503414,
+        "total_weight": 19.138083
+      },
+      "exact_normalized_optimum_reference_only": 0.7872721107960499,
+      "exact_optimum_reference_only": 15.066879,
+      "family": "watts_strogatz",
+      "graph_id": "388177d7a5c5838ec5861d69f4b9e09b0cd92c5d5ad18b8759b5d5ac150e60c9",
+      "seed": 23007
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "config": {
+        "k": 4,
+        "n_nodes": 8,
+        "p": 0.2,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.4,
+        "degree_variance": 0.5,
+        "density": 0.5714285714285714,
+        "max_degree": 5,
+        "max_weight": 1.0,
+        "mean_degree": 4.0,
+        "mean_weight": 1.0,
+        "min_degree": 3,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 16,
+        "n_nodes": 8,
+        "std_weight": 0.0,
+        "total_weight": 16.0
+      },
+      "exact_normalized_optimum_reference_only": 0.75,
+      "exact_optimum_reference_only": 12.0,
+      "family": "watts_strogatz",
+      "graph_id": "1724f8969ef4186a422c3b2f1a46d2afe70e3f0ce28daeb423f0fd6afb1c9d26",
+      "seed": 23008
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 2.494876
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.20696
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 0.668099
+          },
+          {
+            "u": 0,
+            "v": 8,
+            "weight": 0.651704
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.399464
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.502831
+          },
+          {
+            "u": 1,
+            "v": 5,
+            "weight": 2.437918
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 1.53317
+          },
+          {
+            "u": 1,
+            "v": 8,
+            "weight": 2.300299
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.034173
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 2.222044
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 0.681488
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.524302
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.923237
+          },
+          {
+            "u": 4,
+            "v": 7,
+            "weight": 1.633438
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 1.62491
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 2.151991
+          },
+          {
+            "u": 6,
+            "v": 8,
+            "weight": 0.964289
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "config": {
+        "k": 4,
+        "n_nodes": 9,
+        "p": 0.45,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.3814814814814815,
+        "degree_variance": 0.6666666666666666,
+        "density": 0.5,
+        "max_degree": 5,
+        "max_weight": 2.494876,
+        "mean_degree": 4.0,
+        "mean_weight": 1.4975107222222221,
+        "min_degree": 3,
+        "min_weight": 0.524302,
+        "n_components": 1,
+        "n_edges": 18,
+        "n_nodes": 9,
+        "std_weight": 0.6369849148367998,
+        "total_weight": 26.955193
+      },
+      "exact_normalized_optimum_reference_only": 0.8204850545866987,
+      "exact_optimum_reference_only": 22.116333,
+      "family": "watts_strogatz",
+      "graph_id": "72f042e3d609950fa4387a07fc9a0b0a91e26c5e40f2d5913e75f9afc0413b4d",
+      "seed": 23009
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 7,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 8,
+            "v": 9,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "config": {
+        "k": 4,
+        "n_nodes": 10,
+        "p": 0.2,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.3466666666666667,
+        "degree_variance": 0.8,
+        "density": 0.4444444444444444,
+        "max_degree": 6,
+        "max_weight": 1.0,
+        "mean_degree": 4.0,
+        "mean_weight": 1.0,
+        "min_degree": 3,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 20,
+        "n_nodes": 10,
+        "std_weight": 0.0,
+        "total_weight": 20.0
+      },
+      "exact_normalized_optimum_reference_only": 0.75,
+      "exact_optimum_reference_only": 15.0,
+      "family": "watts_strogatz",
+      "graph_id": "4508f70004b80dac980763b5cf9505bda1ac812d4f59e85e05aab3935d1df73e",
+      "seed": 23010
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 2.254896
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 2.014877
+          },
+          {
+            "u": 0,
+            "v": 9,
+            "weight": 0.744203
+          },
+          {
+            "u": 0,
+            "v": 10,
+            "weight": 2.371383
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.523768
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 2.227118
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 2.197212
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 0.861136
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.188825
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.45545
+          },
+          {
+            "u": 3,
+            "v": 6,
+            "weight": 1.209242
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.503885
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 0.719165
+          },
+          {
+            "u": 4,
+            "v": 7,
+            "weight": 1.937702
+          },
+          {
+            "u": 4,
+            "v": 8,
+            "weight": 0.539634
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 0.74806
+          },
+          {
+            "u": 5,
+            "v": 8,
+            "weight": 2.265501
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 0.792994
+          },
+          {
+            "u": 6,
+            "v": 8,
+            "weight": 1.794131
+          },
+          {
+            "u": 8,
+            "v": 9,
+            "weight": 2.289145
+          },
+          {
+            "u": 8,
+            "v": 10,
+            "weight": 0.666528
+          },
+          {
+            "u": 9,
+            "v": 10,
+            "weight": 1.592878
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "config": {
+        "k": 4,
+        "n_nodes": 11,
+        "p": 0.45,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.35757575757575755,
+        "degree_variance": 0.5454545454545454,
+        "density": 0.4,
+        "max_degree": 5,
+        "max_weight": 2.371383,
+        "mean_degree": 4.0,
+        "mean_weight": 1.4953515000000002,
+        "min_degree": 3,
+        "min_weight": 0.539634,
+        "n_components": 1,
+        "n_edges": 22,
+        "n_nodes": 11,
+        "std_weight": 0.6237471996028044,
+        "total_weight": 32.897733
+      },
+      "exact_normalized_optimum_reference_only": 0.8227596716162782,
+      "exact_optimum_reference_only": 27.066928,
+      "family": "watts_strogatz",
+      "graph_id": "ffc46ced3a530372bf6390915f49231d93a78a8c6d81edb97d6350aac6817525",
+      "seed": 23011
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 8,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 9,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 9,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 10,
+            "v": 11,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "config": {
+        "k": 4,
+        "n_nodes": 12,
+        "p": 0.2,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.4888888888888889,
+        "degree_variance": 0.6666666666666666,
+        "density": 0.36363636363636365,
+        "max_degree": 6,
+        "max_weight": 1.0,
+        "mean_degree": 4.0,
+        "mean_weight": 1.0,
+        "min_degree": 3,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 24,
+        "n_nodes": 12,
+        "std_weight": 0.0,
+        "total_weight": 24.0
+      },
+      "exact_normalized_optimum_reference_only": 0.75,
+      "exact_optimum_reference_only": 18.0,
+      "family": "watts_strogatz",
+      "graph_id": "459a12c463a2319447edabbe207d7818c59b96627d5fe795b1767ea12783b49d",
+      "seed": 23012
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.651015
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 2.06467
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 2.081196
+          },
+          {
+            "u": 0,
+            "v": 8,
+            "weight": 1.814914
+          },
+          {
+            "u": 0,
+            "v": 9,
+            "weight": 1.356698
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 2.333307
+          },
+          {
+            "u": 1,
+            "v": 5,
+            "weight": 1.98964
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 1.187878
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 1.724964
+          },
+          {
+            "u": 1,
+            "v": 9,
+            "weight": 2.277062
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 0.787177
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.464139
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.530187
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.563062
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.58331
+          },
+          {
+            "u": 3,
+            "v": 7,
+            "weight": 1.082416
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 0.508247
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 1.333629
+          },
+          {
+            "u": 6,
+            "v": 8,
+            "weight": 2.497619
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 1.523075
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "config": {
+        "k": 4,
+        "n_nodes": 10,
+        "p": 0.45,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.6133333333333333,
+        "degree_variance": 1.4,
+        "density": 0.4444444444444444,
+        "max_degree": 6,
+        "max_weight": 2.497619,
+        "mean_degree": 4.0,
+        "mean_weight": 1.56771025,
+        "min_degree": 2,
+        "min_weight": 0.508247,
+        "n_components": 1,
+        "n_edges": 20,
+        "n_nodes": 10,
+        "std_weight": 0.5463503708687196,
+        "total_weight": 31.354205
+      },
+      "exact_normalized_optimum_reference_only": 0.8195651269104095,
+      "exact_optimum_reference_only": 25.696812999999995,
+      "family": "watts_strogatz",
+      "graph_id": "8bd204b1524d8ac672c632abd1927c510797f9435cbd36533cbf45ebcb8ec9e6",
+      "seed": 23013
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "config": {
+        "m": 1,
+        "n_nodes": 4,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.25,
+        "density": 0.5,
+        "max_degree": 2,
+        "max_weight": 1.0,
+        "mean_degree": 1.5,
+        "mean_weight": 1.0,
+        "min_degree": 1,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 3,
+        "n_nodes": 4,
+        "std_weight": 0.0,
+        "total_weight": 3.0
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 3.0,
+      "family": "barabasi_albert",
+      "graph_id": "25e39e5433fcaedab1242486a44efb3602d7d96212c9cc0d29b5fe5022db740d",
+      "seed": 24001
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 0.912797
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.589496
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 0.939034
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.102911
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "config": {
+        "m": 1,
+        "n_nodes": 5,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.64,
+        "density": 0.4,
+        "max_degree": 3,
+        "max_weight": 1.589496,
+        "mean_degree": 1.6,
+        "mean_weight": 1.1360595,
+        "min_degree": 1,
+        "min_weight": 0.912797,
+        "n_components": 1,
+        "n_edges": 4,
+        "n_nodes": 5,
+        "std_weight": 0.2717391553222502,
+        "total_weight": 4.544238
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 4.544238,
+      "family": "barabasi_albert",
+      "graph_id": "0bbc34c57cfcfc4f4dca0a7827c2bb7f39ba415e7f14e426d5c6b2b2e3583f7e",
+      "seed": 24002
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "config": {
+        "m": 2,
+        "n_nodes": 6,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.6055555555555555,
+        "degree_variance": 1.5555555555555556,
+        "density": 0.5333333333333333,
+        "max_degree": 5,
+        "max_weight": 1.0,
+        "mean_degree": 2.6666666666666665,
+        "mean_weight": 1.0,
+        "min_degree": 1,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 8,
+        "n_nodes": 6,
+        "std_weight": 0.0,
+        "total_weight": 8.0
+      },
+      "exact_normalized_optimum_reference_only": 0.75,
+      "exact_optimum_reference_only": 6.0,
+      "family": "barabasi_albert",
+      "graph_id": "103ac04066b2d2e0fa0a63fbb295bf42590e6338d988e19a2052d1d8a92b61db",
+      "seed": 24003
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.37639
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 2.083271
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.686105
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 0.681433
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 1.550914
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 0.697529
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 2.032977
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.524556
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.303376
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.30153
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "config": {
+        "m": 2,
+        "n_nodes": 7,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.3333333333333333,
+        "degree_variance": 0.4081632653061225,
+        "density": 0.47619047619047616,
+        "max_degree": 4,
+        "max_weight": 2.083271,
+        "mean_degree": 2.857142857142857,
+        "mean_weight": 1.4238080999999998,
+        "min_degree": 2,
+        "min_weight": 0.681433,
+        "n_components": 1,
+        "n_edges": 10,
+        "n_nodes": 7,
+        "std_weight": 0.4484852504795336,
+        "total_weight": 14.238081
+      },
+      "exact_normalized_optimum_reference_only": 0.8058232707062138,
+      "exact_optimum_reference_only": 11.473377,
+      "family": "barabasi_albert",
+      "graph_id": "551be4b0894a4866c04941dd26ad303c01e04b0cf9c6f39b55bbea795d2dd5d9",
+      "seed": 24004
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "config": {
+        "m": 2,
+        "n_nodes": 8,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.6166666666666667,
+        "degree_variance": 2.0,
+        "density": 0.42857142857142855,
+        "max_degree": 6,
+        "max_weight": 1.0,
+        "mean_degree": 3.0,
+        "mean_weight": 1.0,
+        "min_degree": 2,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 12,
+        "n_nodes": 8,
+        "std_weight": 0.0,
+        "total_weight": 12.0
+      },
+      "exact_normalized_optimum_reference_only": 0.8333333333333334,
+      "exact_optimum_reference_only": 10.0,
+      "family": "barabasi_albert",
+      "graph_id": "169dbd67d9b7e082768833092ba3f4e4b3a8f7deb9a35ed007aa767e4b0e9077",
+      "seed": 24005
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.56217
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 0.628776
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 0.892223
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.586494
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.502252
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 1.13595
+          },
+          {
+            "u": 0,
+            "v": 8,
+            "weight": 0.706437
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.582887
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.202039
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.510364
+          },
+          {
+            "u": 3,
+            "v": 7,
+            "weight": 0.725541
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.567827
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 0.956469
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 0.531357
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "config": {
+        "m": 2,
+        "n_nodes": 9,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.4470899470899471,
+        "degree_variance": 2.5432098765432096,
+        "density": 0.3888888888888889,
+        "max_degree": 7,
+        "max_weight": 1.586494,
+        "mean_degree": 3.111111111111111,
+        "mean_weight": 1.149341857142857,
+        "min_degree": 1,
+        "min_weight": 0.531357,
+        "n_components": 1,
+        "n_edges": 14,
+        "n_nodes": 9,
+        "std_weight": 0.3886271794490846,
+        "total_weight": 16.090786
+      },
+      "exact_normalized_optimum_reference_only": 0.8368246896080775,
+      "exact_optimum_reference_only": 13.465167000000001,
+      "family": "barabasi_albert",
+      "graph_id": "53204aaa9a67796ce76cd0828af98b659b5f7e7276ca88587db980af8eeacc46",
+      "seed": 24006
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "config": {
+        "m": 2,
+        "n_nodes": 10,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.7861111111111111,
+        "degree_variance": 4.359999999999999,
+        "density": 0.35555555555555557,
+        "max_degree": 9,
+        "max_weight": 1.0,
+        "mean_degree": 3.2,
+        "mean_weight": 1.0,
+        "min_degree": 2,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 16,
+        "n_nodes": 10,
+        "std_weight": 0.0,
+        "total_weight": 16.0
+      },
+      "exact_normalized_optimum_reference_only": 0.8125,
+      "exact_optimum_reference_only": 13.0,
+      "family": "barabasi_albert",
+      "graph_id": "1a4a3c420a2b39b84af2f311e152d2faf5e2fb9a662015ae4d19a77819f87752",
+      "seed": 24007
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 0.538958
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.512794
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 2.132464
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.031455
+          },
+          {
+            "u": 0,
+            "v": 9,
+            "weight": 2.370602
+          },
+          {
+            "u": 0,
+            "v": 10,
+            "weight": 2.173956
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.501841
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 0.976609
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 1.40387
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.73857
+          },
+          {
+            "u": 2,
+            "v": 8,
+            "weight": 0.820845
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 2.475402
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.74511
+          },
+          {
+            "u": 3,
+            "v": 10,
+            "weight": 2.377932
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.185649
+          },
+          {
+            "u": 4,
+            "v": 7,
+            "weight": 0.774502
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 2.342016
+          },
+          {
+            "u": 7,
+            "v": 9,
+            "weight": 1.499866
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "config": {
+        "m": 2,
+        "n_nodes": 11,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.3757575757575758,
+        "degree_variance": 2.925619834710744,
+        "density": 0.32727272727272727,
+        "max_degree": 6,
+        "max_weight": 2.475402,
+        "mean_degree": 3.272727272727273,
+        "mean_weight": 1.5890245,
+        "min_degree": 1,
+        "min_weight": 0.538958,
+        "n_components": 1,
+        "n_edges": 18,
+        "n_nodes": 11,
+        "std_weight": 0.6023369147554705,
+        "total_weight": 28.602441
+      },
+      "exact_normalized_optimum_reference_only": 0.862602006590976,
+      "exact_optimum_reference_only": 24.672523,
+      "family": "barabasi_albert",
+      "graph_id": "95423fe8c92087d3be1a11819b252cfaa6306475e7e1234fb6e2cec6d619e58b",
+      "seed": 24008
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 7,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 9,
+            "v": 11,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "config": {
+        "m": 2,
+        "n_nodes": 12,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.5337301587301587,
+        "degree_variance": 3.888888888888889,
+        "density": 0.30303030303030304,
+        "max_degree": 8,
+        "max_weight": 1.0,
+        "mean_degree": 3.3333333333333335,
+        "mean_weight": 1.0,
+        "min_degree": 2,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 20,
+        "n_nodes": 12,
+        "std_weight": 0.0,
+        "total_weight": 20.0
+      },
+      "exact_normalized_optimum_reference_only": 0.8,
+      "exact_optimum_reference_only": 16.0,
+      "family": "barabasi_albert",
+      "graph_id": "1ded279f6625f2251b297daa6d402f1cad44d938832f20ddddba6f42a9dd8b7b",
+      "seed": 24009
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.377553
+          },
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 0.625503
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 0.594426
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.375307
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.518737
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.80909
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.715283
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 2.041082
+          },
+          {
+            "u": 2,
+            "v": 6,
+            "weight": 0.805927
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.892545
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "config": {
+        "m": 2,
+        "n_nodes": 7,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.7999999999999999,
+        "degree_variance": 1.836734693877551,
+        "density": 0.47619047619047616,
+        "max_degree": 6,
+        "max_weight": 2.041082,
+        "mean_degree": 2.857142857142857,
+        "mean_weight": 1.2755453,
+        "min_degree": 2,
+        "min_weight": 0.594426,
+        "n_components": 1,
+        "n_edges": 10,
+        "n_nodes": 7,
+        "std_weight": 0.489621779688986,
+        "total_weight": 12.755453
+      },
+      "exact_normalized_optimum_reference_only": 0.9043601979482815,
+      "exact_optimum_reference_only": 11.535524,
+      "family": "barabasi_albert",
+      "graph_id": "55d870365c1a13d5b944b0f0d680d2e2f81db728b06772aa9edba40879756050",
+      "seed": 24010
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "config": {
+        "d": 2,
+        "n_nodes": 4,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.6666666666666666,
+        "max_degree": 2,
+        "max_weight": 1.0,
+        "mean_degree": 2.0,
+        "mean_weight": 1.0,
+        "min_degree": 2,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 4,
+        "n_nodes": 4,
+        "std_weight": 0.0,
+        "total_weight": 4.0
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 4.0,
+      "family": "random_regular",
+      "graph_id": "c856b9f60ede728763059f40617a2b488ef18a7777d9cd8bda5dc301f29027d4",
+      "seed": 25001
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 2.122946
+          },
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.754324
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 2.114893
+          },
+          {
+            "u": 1,
+            "v": 4,
+            "weight": 1.12792
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 0.533876
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "config": {
+        "d": 2,
+        "n_nodes": 5,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.5,
+        "max_degree": 2,
+        "max_weight": 2.122946,
+        "mean_degree": 2.0,
+        "mean_weight": 1.5307917999999998,
+        "min_degree": 2,
+        "min_weight": 0.533876,
+        "n_components": 1,
+        "n_edges": 5,
+        "n_nodes": 5,
+        "std_weight": 0.6161062006473884,
+        "total_weight": 7.653959
+      },
+      "exact_normalized_optimum_reference_only": 0.9302483851820997,
+      "exact_optimum_reference_only": 7.120082999999999,
+      "family": "random_regular",
+      "graph_id": "0ebe7b122740b8aaa9368ce231ae00fb80c3683bac9f1d3c69fc1cd550f91cce",
+      "seed": 25002
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "config": {
+        "d": 2,
+        "n_nodes": 6,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.4,
+        "max_degree": 2,
+        "max_weight": 1.0,
+        "mean_degree": 2.0,
+        "mean_weight": 1.0,
+        "min_degree": 2,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 6,
+        "n_nodes": 6,
+        "std_weight": 0.0,
+        "total_weight": 6.0
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 6.0,
+      "family": "random_regular",
+      "graph_id": "8e3d6dc489125109d9bd21156d0a8338ffe2c2cafd1b40e5b209508daf7e9ffd",
+      "seed": 25003
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 4,
+            "weight": 0.563962
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 2.202582
+          },
+          {
+            "u": 1,
+            "v": 5,
+            "weight": 2.153332
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 0.952166
+          },
+          {
+            "u": 2,
+            "v": 3,
+            "weight": 1.745122
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 0.553078
+          },
+          {
+            "u": 3,
+            "v": 6,
+            "weight": 0.62537
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "config": {
+        "d": 2,
+        "n_nodes": 7,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.3333333333333333,
+        "max_degree": 2,
+        "max_weight": 2.202582,
+        "mean_degree": 2.0,
+        "mean_weight": 1.256516,
+        "min_degree": 2,
+        "min_weight": 0.553078,
+        "n_components": 1,
+        "n_edges": 7,
+        "n_nodes": 7,
+        "std_weight": 0.6972892304206134,
+        "total_weight": 8.795612
+      },
+      "exact_normalized_optimum_reference_only": 0.9371188724559474,
+      "exact_optimum_reference_only": 8.242534000000001,
+      "family": "random_regular",
+      "graph_id": "0ad2c660212f93d76697d6f244b377f10e95844e73918116d7245dcb9dfc2f29",
+      "seed": 25004
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 2,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 5,
+            "v": 7,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "config": {
+        "d": 2,
+        "n_nodes": 8,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.2857142857142857,
+        "max_degree": 2,
+        "max_weight": 1.0,
+        "mean_degree": 2.0,
+        "mean_weight": 1.0,
+        "min_degree": 2,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 8,
+        "n_nodes": 8,
+        "std_weight": 0.0,
+        "total_weight": 8.0
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 8.0,
+      "family": "random_regular",
+      "graph_id": "3c7184686094dbd732e605a20f6b1dfb84b64144c8848b95c05e551a77f7837e",
+      "seed": 25005
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 2,
+            "weight": 2.006145
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 2.082444
+          },
+          {
+            "u": 1,
+            "v": 6,
+            "weight": 2.408481
+          },
+          {
+            "u": 1,
+            "v": 8,
+            "weight": 2.482723
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.488944
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.876043
+          },
+          {
+            "u": 3,
+            "v": 8,
+            "weight": 0.640816
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 2.483841
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 1.645265
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "config": {
+        "d": 2,
+        "n_nodes": 9,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.3333333333333333,
+        "degree_variance": 0.0,
+        "density": 0.25,
+        "max_degree": 2,
+        "max_weight": 2.483841,
+        "mean_degree": 2.0,
+        "mean_weight": 1.9016335555555557,
+        "min_degree": 2,
+        "min_weight": 0.640816,
+        "n_components": 2,
+        "n_edges": 9,
+        "n_nodes": 9,
+        "std_weight": 0.5581211668589758,
+        "total_weight": 17.114702
+      },
+      "exact_normalized_optimum_reference_only": 0.9130020493491502,
+      "exact_optimum_reference_only": 15.625758000000001,
+      "family": "random_regular",
+      "graph_id": "3430b156b5052fe361533ef0edff7f98078027cdb88fd0b01a7c0973276cfe6c",
+      "seed": 25006
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "config": {
+        "d": 2,
+        "n_nodes": 10,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.2222222222222222,
+        "max_degree": 2,
+        "max_weight": 1.0,
+        "mean_degree": 2.0,
+        "mean_weight": 1.0,
+        "min_degree": 2,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 10,
+        "n_nodes": 10,
+        "std_weight": 0.0,
+        "total_weight": 10.0
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 10.0,
+      "family": "random_regular",
+      "graph_id": "0967d0fd3c24b578e4bc4be2e05067bc56415fc46282cbf5e14e3fbe47b4f05e",
+      "seed": 25007
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 1.355729
+          },
+          {
+            "u": 0,
+            "v": 6,
+            "weight": 0.796642
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 0.992816
+          },
+          {
+            "u": 1,
+            "v": 9,
+            "weight": 1.386925
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 2.42979
+          },
+          {
+            "u": 2,
+            "v": 5,
+            "weight": 2.234251
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 0.893159
+          },
+          {
+            "u": 5,
+            "v": 9,
+            "weight": 1.473235
+          },
+          {
+            "u": 6,
+            "v": 10,
+            "weight": 2.403283
+          },
+          {
+            "u": 7,
+            "v": 8,
+            "weight": 1.729005
+          },
+          {
+            "u": 8,
+            "v": 10,
+            "weight": 0.838808
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "config": {
+        "d": 2,
+        "n_nodes": 11,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.2,
+        "max_degree": 2,
+        "max_weight": 2.42979,
+        "mean_degree": 2.0,
+        "mean_weight": 1.5030584545454546,
+        "min_degree": 2,
+        "min_weight": 0.796642,
+        "n_components": 1,
+        "n_edges": 11,
+        "n_nodes": 11,
+        "std_weight": 0.5926512032679722,
+        "total_weight": 16.533643
+      },
+      "exact_normalized_optimum_reference_only": 0.9518169105260106,
+      "exact_optimum_reference_only": 15.737001000000003,
+      "family": "random_regular",
+      "graph_id": "ea5cdc2bca835d5485ac1faa621e104deba7fafacfe1fda43ac25d8e2f005e12",
+      "seed": 25008
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 1,
+            "weight": 1.0
+          },
+          {
+            "u": 0,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 2,
+            "v": 9,
+            "weight": 1.0
+          },
+          {
+            "u": 3,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 5,
+            "weight": 1.0
+          },
+          {
+            "u": 4,
+            "v": 10,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 1.0
+          },
+          {
+            "u": 6,
+            "v": 8,
+            "weight": 1.0
+          },
+          {
+            "u": 8,
+            "v": 11,
+            "weight": 1.0
+          },
+          {
+            "u": 9,
+            "v": 10,
+            "weight": 1.0
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "config": {
+        "d": 2,
+        "n_nodes": 12,
+        "weighted": false
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.0,
+        "degree_variance": 0.0,
+        "density": 0.18181818181818182,
+        "max_degree": 2,
+        "max_weight": 1.0,
+        "mean_degree": 2.0,
+        "mean_weight": 1.0,
+        "min_degree": 2,
+        "min_weight": 1.0,
+        "n_components": 1,
+        "n_edges": 12,
+        "n_nodes": 12,
+        "std_weight": 0.0,
+        "total_weight": 12.0
+      },
+      "exact_normalized_optimum_reference_only": 1.0,
+      "exact_optimum_reference_only": 12.0,
+      "family": "random_regular",
+      "graph_id": "637112797c28334bb53f3d982fa40441b5d8d7cd3cfc8c95adce9e1c7bd7ddb7",
+      "seed": 25009
+    },
+    {
+      "canonical_graph": {
+        "edges": [
+          {
+            "u": 0,
+            "v": 3,
+            "weight": 2.46147
+          },
+          {
+            "u": 0,
+            "v": 5,
+            "weight": 0.899326
+          },
+          {
+            "u": 0,
+            "v": 7,
+            "weight": 1.391986
+          },
+          {
+            "u": 1,
+            "v": 3,
+            "weight": 2.467395
+          },
+          {
+            "u": 1,
+            "v": 7,
+            "weight": 1.45841
+          },
+          {
+            "u": 1,
+            "v": 8,
+            "weight": 0.575189
+          },
+          {
+            "u": 2,
+            "v": 4,
+            "weight": 1.668166
+          },
+          {
+            "u": 2,
+            "v": 8,
+            "weight": 2.033923
+          },
+          {
+            "u": 2,
+            "v": 9,
+            "weight": 1.408551
+          },
+          {
+            "u": 3,
+            "v": 4,
+            "weight": 1.2706
+          },
+          {
+            "u": 4,
+            "v": 9,
+            "weight": 0.925614
+          },
+          {
+            "u": 5,
+            "v": 6,
+            "weight": 0.540909
+          },
+          {
+            "u": 5,
+            "v": 8,
+            "weight": 1.777713
+          },
+          {
+            "u": 6,
+            "v": 7,
+            "weight": 0.527682
+          },
+          {
+            "u": 6,
+            "v": 9,
+            "weight": 1.450039
+          }
+        ],
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "config": {
+        "d": 3,
+        "n_nodes": 10,
+        "weight_high": 2.5,
+        "weight_low": 0.5,
+        "weighted": true
+      },
+      "descriptors": {
+        "clustering_coefficient": 0.1,
+        "degree_variance": 0.0,
+        "density": 0.3333333333333333,
+        "max_degree": 3,
+        "max_weight": 2.467395,
+        "mean_degree": 3.0,
+        "mean_weight": 1.3904648666666664,
+        "min_degree": 3,
+        "min_weight": 0.527682,
+        "n_components": 1,
+        "n_edges": 15,
+        "n_nodes": 10,
+        "std_weight": 0.6087653318578368,
+        "total_weight": 20.856973
+      },
+      "exact_normalized_optimum_reference_only": 0.9048884035089845,
+      "exact_optimum_reference_only": 18.873232999999995,
+      "family": "random_regular",
+      "graph_id": "5eddc1b87a92c7c0673426343eb64c905445edab821ad8be851bb727fe439608",
+      "seed": 25010
+    }
+  ],
+  "n_unique_graphs": 60,
+  "n_unweighted_graphs": 20,
+  "n_weighted_graphs": 40,
+  "node_size_distribution": {
+    "10": 8,
+    "11": 6,
+    "12": 6,
+    "4": 6,
+    "5": 6,
+    "6": 7,
+    "7": 7,
+    "8": 7,
+    "9": 7
+  },
+  "overlap_with_gate5_count": 0,
+  "seed_base": 20000
+}

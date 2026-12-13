@@ -1,0 +1,18 @@
+{
+  "beta_domain": [
+    0.0,
+    3.141592653589793
+  ],
+  "budget_per_method": 8,
+  "gamma_scaled_domain": [
+    0.0,
+    6.283185307179586
+  ],
+  "pool_size": 64,
+  "sampling_method": "sobol_scrambled",
+  "trial_seeds": [
+    101,
+    202,
+    303
+  ]
+}

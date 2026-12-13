@@ -1,0 +1,155 @@
+{
+  "created_utc": "2026-12-13T18:45:51.617886Z",
+  "environment_versions": {
+    "graphpilot": "0.1.0",
+    "joblib": "1.6.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "platform": "macOS-15.7.9-arm64-arm-64bit-Mach-O",
+    "python": "3.13.5",
+    "qiskit": "2.6.3",
+    "qiskit_aer": "0.18.4",
+    "scikit_learn": "1.10.0",
+    "scipy": "1.18.1"
+  },
+  "feature_schema": {
+    "categorical_features": [
+      "graph_family"
+    ],
+    "numeric_features": [
+      "n_nodes",
+      "n_edges",
+      "density",
+      "min_degree",
+      "max_degree",
+      "mean_degree",
+      "degree_variance",
+      "n_components",
+      "clustering_coefficient",
+      "min_weight",
+      "max_weight",
+      "mean_weight",
+      "std_weight",
+      "total_weight",
+      "gamma_scaled",
+      "beta",
+      "qaoa_p"
+    ]
+  },
+  "hyperparameters": {
+    "dummy_mean": {
+      "strategy": "mean"
+    },
+    "extra_trees": {
+      "max_depth": null,
+      "min_samples_leaf": 2,
+      "n_estimators": 200,
+      "random_state": 42
+    },
+    "random_forest": {
+      "max_depth": null,
+      "min_samples_leaf": 2,
+      "n_estimators": 200,
+      "random_state": 42
+    }
+  },
+  "model_artifacts": {
+    "dummy_mean": "data/ml_artifacts/models/dummy_mean.joblib",
+    "extra_trees": "data/ml_artifacts/models/extra_trees.joblib",
+    "random_forest": "data/ml_artifacts/models/random_forest.joblib"
+  },
+  "seed": 42,
+  "selected_model": "extra_trees",
+  "selection_criterion": "lowest validation RMSE",
+  "split_counts": {
+    "test_graphs": 12,
+    "test_rows": 384,
+    "train_graphs": 36,
+    "train_rows": 1152,
+    "val_graphs": 12,
+    "val_rows": 384
+  },
+  "target_field": "simulated_normalized_expected_cut",
+  "test_metrics": {
+    "dummy_mean": {
+      "best_in_top1_rate": 0.0,
+      "best_in_top5_rate": 0.08333333333333333,
+      "mae": 0.07192311096271853,
+      "mean_per_graph_spearman": null,
+      "n_graphs": 12,
+      "n_rows": 384,
+      "r2": -0.006124424843151566,
+      "rmse": 0.09829846634740212,
+      "spearman_overall": null,
+      "top1_regret_mean": 0.06113590703110002,
+      "top5_regret_mean": 0.019812902205000583
+    },
+    "extra_trees": {
+      "best_in_top1_rate": 0.5833333333333334,
+      "best_in_top5_rate": 0.9166666666666666,
+      "mae": 0.022151938380134174,
+      "mean_per_graph_spearman": 0.7493890518084066,
+      "n_graphs": 12,
+      "n_rows": 384,
+      "r2": 0.8583607046795338,
+      "rmse": 0.0368818565767548,
+      "spearman_overall": 0.861099996609135,
+      "top1_regret_mean": 0.01210297735421098,
+      "top5_regret_mean": 0.00020538106117845567
+    },
+    "random_forest": {
+      "best_in_top1_rate": 0.6666666666666666,
+      "best_in_top5_rate": 0.8333333333333334,
+      "mae": 0.024746738447773652,
+      "mean_per_graph_spearman": 0.770863880742913,
+      "n_graphs": 12,
+      "n_rows": 384,
+      "r2": 0.8448110056171578,
+      "rmse": 0.038605693236679374,
+      "spearman_overall": 0.8652453290834492,
+      "top1_regret_mean": 0.010911465887492172,
+      "top5_regret_mean": 0.0009409983387003255
+    }
+  },
+  "validation_metrics": {
+    "dummy_mean": {
+      "best_in_top1_rate": 0.0,
+      "best_in_top5_rate": 0.25,
+      "mae": 0.060343576684448196,
+      "mean_per_graph_spearman": null,
+      "n_graphs": 12,
+      "n_rows": 384,
+      "r2": -1.7800768415288104e-05,
+      "rmse": 0.08423291109873156,
+      "spearman_overall": null,
+      "top1_regret_mean": 0.07049345755154822,
+      "top5_regret_mean": 0.019826116518461574
+    },
+    "extra_trees": {
+      "best_in_top1_rate": 0.4166666666666667,
+      "best_in_top5_rate": 0.6666666666666666,
+      "mae": 0.022226380864410946,
+      "mean_per_graph_spearman": 0.6862781036168132,
+      "n_graphs": 12,
+      "n_rows": 384,
+      "r2": 0.8476919359271444,
+      "rmse": 0.03287300409751885,
+      "spearman_overall": 0.78843948153674,
+      "top1_regret_mean": 0.008641383907023986,
+      "top5_regret_mean": 0.0035938972198304255
+    },
+    "random_forest": {
+      "best_in_top1_rate": 0.4166666666666667,
+      "best_in_top5_rate": 0.6666666666666666,
+      "mae": 0.023604001087461968,
+      "mean_per_graph_spearman": 0.7007881231671553,
+      "n_graphs": 12,
+      "n_rows": 384,
+      "r2": 0.8357600063772997,
+      "rmse": 0.034136375303289355,
+      "spearman_overall": 0.7966576667457869,
+      "top1_regret_mean": 0.008641383907023986,
+      "top5_regret_mean": 0.0035938972198304255
+    }
+  }
+}
