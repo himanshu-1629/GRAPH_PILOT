@@ -13,6 +13,7 @@ import joblib
 import sklearn
 
 from graphpilot.api.config import ApiSettings
+from graphpilot.ml.p2_training import load_p2_model_artifact
 
 
 @dataclass
@@ -24,6 +25,11 @@ class AppRuntimeState:
     model_sha256: str | None
     ml_diagnostic: str | None
     gate5_training_summary: dict[str, object] | None
+    ml_p2_ready: bool = False
+    model_p2: Any | None = None
+    model_p2_name: str | None = None
+    model_p2_sha256: str | None = None
+    ml_p2_diagnostic: str | None = None
 
 
 def _compute_sha256(path) -> str:
@@ -105,6 +111,7 @@ def load_verified_runtime_state(settings: ApiSettings) -> AppRuntimeState:
             gate5_training_summary=gate5_summary,
         )
 
+    p2_ready, p2_model, p2_name, p2_sha, p2_diag = _load_p2_state(settings)
     return AppRuntimeState(
         settings=settings,
         ml_ready=True,
@@ -113,7 +120,26 @@ def load_verified_runtime_state(settings: ApiSettings) -> AppRuntimeState:
         model_sha256=actual_sha,
         ml_diagnostic=None,
         gate5_training_summary=gate5_summary,
+        ml_p2_ready=p2_ready,
+        model_p2=p2_model,
+        model_p2_name=p2_name,
+        model_p2_sha256=p2_sha,
+        ml_p2_diagnostic=p2_diag,
     )
+
+
+def _load_p2_state(settings: ApiSettings) -> tuple[bool, Any | None, str | None, str | None, str | None]:
+    p2_path = settings.p2_model_path
+    if not p2_path.exists():
+        return False, None, None, None, "Frozen p=2 ML model artifact is missing."
+    actual_sha = _compute_sha256(p2_path)
+    if actual_sha != settings.expected_p2_model_sha256:
+        return False, None, None, None, "Frozen p=2 ML model checksum mismatch; artifact was NOT loaded."
+    try:
+        artifact = load_p2_model_artifact(p2_path)
+    except Exception as exc:
+        return False, None, None, None, f"Frozen p=2 ML model rejected: {exc}"
+    return True, artifact["pipeline"], settings.expected_p2_model_name, actual_sha, None
 
 
 def build_lifespan(settings: ApiSettings):

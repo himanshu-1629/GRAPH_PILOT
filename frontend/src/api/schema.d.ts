@@ -31,6 +31,10 @@ export interface ApiHealthResponse {
   loaded_model_name: string | null;
   loaded_model_sha256: string | null;
   ml_diagnostic: string | null;
+  ml_p2_ready?: boolean;
+  loaded_p2_model_name?: string | null;
+  loaded_p2_model_sha256?: string | null;
+  ml_p2_diagnostic?: string | null;
 }
 
 export interface Gate5TrainingSummary {
@@ -55,6 +59,9 @@ export interface ApiMetadataResponse {
   frozen_ml_model_sha256: string | null;
   ml_feature_schema_version: string;
   ml_ready: boolean;
+  frozen_p2_ml_model_name?: string | null;
+  frozen_p2_ml_model_sha256?: string | null;
+  ml_p2_ready?: boolean;
   gate5_training_summary: Gate5TrainingSummary | null;
   gate6_benchmark_conclusion: string;
 }
@@ -155,7 +162,7 @@ export interface ExactMaxCutResponse {
 
 export interface QaoaOptimizeRequest {
   graph: GraphInput;
-  p: 1;
+  p: 1 | 2;
   mode: SimulationMode;
   shots?: number | null;
   seed: number;
@@ -199,12 +206,14 @@ export interface ParameterCandidateInput {
   candidate_id?: string | null;
   gamma_scaled: number;
   beta: number;
+  gamma_scaled_2?: number | null;
+  beta_2?: number | null;
 }
 
 export interface RankCandidatesRequest {
   graph: GraphInput;
   graph_family: GraphFamily;
-  p: 1;
+  p: 1 | 2;
   candidates: ParameterCandidateInput[];
 }
 
@@ -215,6 +224,9 @@ export interface RankedCandidateItem {
   gamma_scaled: number;
   gamma: number;
   beta: number;
+  gamma_scaled_2?: number | null;
+  gamma_2?: number | null;
+  beta_2?: number | null;
   predicted_normalized_expected_cut: number;
   is_prediction: true;
   simulator_evaluated: false;
@@ -224,6 +236,7 @@ export interface RankCandidatesResponse {
   is_prediction: true;
   simulator_evaluated: false;
   disclaimer: string;
+  qaoa_p?: number;
   model_name: string;
   model_sha256: string;
   graph_id: string;

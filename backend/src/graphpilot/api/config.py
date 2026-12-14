@@ -16,6 +16,10 @@ FROZEN_MODEL_NAME = "extra_trees"
 FROZEN_MODEL_PATH = REPO_ROOT / "data" / "ml_artifacts" / "models" / "extra_trees.joblib"
 FROZEN_MODEL_SHA256 = "48ae449cb17c621ee1bb36fd6ea987ebdd5f7c3fa7476d2da54a780cc65cba6b"
 
+FROZEN_P2_MODEL_NAME = "extra_trees_p2"
+FROZEN_P2_MODEL_PATH = REPO_ROOT / "data" / "ml_p2_artifacts" / "models" / "extra_trees_p2.joblib"
+FROZEN_P2_MODEL_SHA256 = "8293caa7dd4e9a9275a413a3f38f33caa06162d2193881674434027d8f687475"
+
 GATE5_REPORT_PATH = REPO_ROOT / "data" / "ml_artifacts" / "evaluation_report.json"
 GATE5_MANIFEST_PATH = REPO_ROOT / "data" / "dataset_manifest.json"
 GATE6_AGGREGATED_PATH = REPO_ROOT / "data" / "gate6_benchmark" / "aggregated_results.json"
@@ -41,6 +45,9 @@ class ApiSettings:
     model_path: Path = FROZEN_MODEL_PATH
     expected_model_sha256: str = FROZEN_MODEL_SHA256
     expected_model_name: str = FROZEN_MODEL_NAME
+    p2_model_path: Path = FROZEN_P2_MODEL_PATH
+    expected_p2_model_sha256: str = FROZEN_P2_MODEL_SHA256
+    expected_p2_model_name: str = FROZEN_P2_MODEL_NAME
     gate5_report_path: Path = GATE5_REPORT_PATH
     gate5_manifest_path: Path = GATE5_MANIFEST_PATH
     gate6_aggregated_path: Path = GATE6_AGGREGATED_PATH

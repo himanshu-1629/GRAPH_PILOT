@@ -76,6 +76,37 @@ export function generateDeterministicCandidates(
   return out;
 }
 
+/**
+ * Generate deterministic 4D Halton(2, 3, 5, 7) candidates for p=2 QAOA in
+ * gamma_scaled_l ∈ [0, 2π], beta_l ∈ [0, π].
+ */
+export function generateDeterministicP2Candidates(
+  count: number,
+  seed: number,
+): ParameterCandidateInput[] {
+  const safeCount = Math.max(1, Math.min(256, Math.floor(count)));
+  const offset = Math.abs(Math.floor(seed)) % 997;
+  const s1 = (offset * 0.61803398875) % 1;
+  const s2 = (offset * 0.38196601125) % 1;
+  const s3 = (offset * 0.75487766625) % 1;
+  const s4 = (offset * 0.56984029099) % 1;
+  const out: ParameterCandidateInput[] = [];
+  for (let i = 0; i < safeCount; i++) {
+    const u1 = (radicalInverse(i + 1, 2) + s1) % 1;
+    const v1 = (radicalInverse(i + 1, 3) + s2) % 1;
+    const u2 = (radicalInverse(i + 1, 5) + s3) % 1;
+    const v2 = (radicalInverse(i + 1, 7) + s4) % 1;
+    out.push({
+      candidate_id: `halton4d_s${seed}_c${String(i).padStart(3, "0")}`,
+      gamma_scaled: Number((u1 * 2 * Math.PI).toFixed(6)),
+      beta: Number((v1 * Math.PI).toFixed(6)),
+      gamma_scaled_2: Number((u2 * 2 * Math.PI).toFixed(6)),
+      beta_2: Number((v2 * Math.PI).toFixed(6)),
+    });
+  }
+  return out;
+}
+
 export function downloadTextFile(filename: string, content: string, mime: string): void {
   const blob = new Blob([content], { type: mime });
   const url = URL.createObjectURL(blob);

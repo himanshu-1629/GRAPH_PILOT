@@ -18,9 +18,9 @@ def test_validation_limits_and_extra_fields_rejected() -> None:
         r_nodes = client.post("/api/v1/maxcut/exact", json={"nodes": list(range(13)), "edges": []})
         assert r_nodes.status_code == 422
 
-        # p > 1 rejected
+        # p > 2 rejected (p=3 not implemented)
         tri = {"nodes": [0, 1, 2], "edges": [{"u": 0, "v": 1}]}
-        r_p = client.post("/api/v1/qaoa/optimize", json={"graph": tri, "p": 2, "mode": "ideal"})
+        r_p = client.post("/api/v1/qaoa/optimize", json={"graph": tri, "p": 3, "mode": "ideal"})
         assert r_p.status_code == 422
 
         # Shots out of range rejected

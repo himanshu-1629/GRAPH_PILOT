@@ -23,7 +23,7 @@ def test_health_and_metadata_and_openapi() -> None:
         m = client.get("/api/v1/meta")
         assert m.status_code == 200
         meta = m.json()
-        assert meta["supported_qaoa_depths"] == [1]
+        assert meta["supported_qaoa_depths"] == [1, 2]
         assert meta["max_api_graph_nodes"] == 12
         assert meta["max_brute_force_nodes"] == 12
         assert meta["frozen_ml_model_sha256"] == FROZEN_MODEL_SHA256

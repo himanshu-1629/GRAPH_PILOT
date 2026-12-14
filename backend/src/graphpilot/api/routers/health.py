@@ -29,4 +29,8 @@ def health_check(state: AppRuntimeState = Depends(get_runtime_state)) -> ApiHeal
         loaded_model_name=state.model_name,
         loaded_model_sha256=state.model_sha256,
         ml_diagnostic=state.ml_diagnostic,
+        ml_p2_ready=state.ml_p2_ready,
+        loaded_p2_model_name=state.model_p2_name,
+        loaded_p2_model_sha256=state.model_p2_sha256,
+        ml_p2_diagnostic=state.ml_p2_diagnostic,
     )

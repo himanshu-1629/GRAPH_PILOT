@@ -1,7 +1,8 @@
 import { render, screen, fireEvent, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { App } from "../src/app/App";
-import { generateDeterministicCandidates } from "../src/utils/format";
+import { QaoaCircuitSvg } from "../src/components/circuits/QaoaCircuitSvg";
+import { generateDeterministicCandidates, generateDeterministicP2Candidates } from "../src/utils/format";
 
 function mockFetchRoutes(routes: Record<string, unknown>, failHealth = false) {
   return vi.spyOn(globalThis, "fetch").mockImplementation(async (input) => {
@@ -122,6 +123,33 @@ describe("GraphPilot Dual-Mode Workbench", () => {
     const b = generateDeterministicCandidates(16, 42);
     expect(a).toEqual(b);
     expect(a).toHaveLength(16);
+
+    const p2 = generateDeterministicP2Candidates(16, 42);
+    expect(p2).toHaveLength(16);
+    expect(p2[0].gamma_scaled_2).toBeDefined();
+    expect(p2[0].beta_2).toBeDefined();
+  });
+
+  it("renders p=1 and p=2 QAOA circuit schematics accurately", () => {
+    const tri = {
+      name: "tri",
+      n_nodes: 3,
+      n_edges: 3,
+      nodes: [0, 1, 2],
+      edges: [
+        { u: 0, v: 1, weight: 1 },
+        { u: 1, v: 2, weight: 1 },
+        { u: 0, v: 2, weight: 1 },
+      ],
+      total_weight: 3,
+      node_to_qubit: { "0": 0, "1": 1, "2": 2 },
+    };
+    const { rerender } = render(<QaoaCircuitSvg graph={tri} p={1} gammas={[0.5]} betas={[0.3]} />);
+    expect(screen.getByRole("img", { name: /Logical p=1 QAOA circuit schematic/i })).toBeInTheDocument();
+    rerender(<QaoaCircuitSvg graph={tri} p={2} gammas={[0.5, 0.9]} betas={[0.3, 0.7]} />);
+    expect(screen.getByRole("img", { name: /Logical p=2 QAOA circuit schematic/i })).toBeInTheDocument();
+    expect(screen.getByText(/L2 Cost/i)).toBeInTheDocument();
+    expect(screen.getByText(/L2 Mixer/i)).toBeInTheDocument();
   });
 
   it("defaults to Guided Mode welcoming homepage and switches/persists to Research Mode", async () => {

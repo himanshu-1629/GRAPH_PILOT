@@ -39,6 +39,10 @@ def post_rank_candidates(
             model_name=state.model_name,
             model_sha256=state.model_sha256,
             ml_diagnostic=state.ml_diagnostic,
+            model_p2=state.model_p2,
+            model_p2_name=state.model_p2_name,
+            model_p2_sha256=state.model_p2_sha256,
+            ml_p2_diagnostic=state.ml_p2_diagnostic,
         )
     except ModelUnavailableError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc

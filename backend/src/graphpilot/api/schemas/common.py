@@ -42,6 +42,10 @@ class ApiHealthResponse(BaseModel):
         default=None,
         description="Safe diagnostic message if ML readiness is False (no stack traces or paths).",
     )
+    ml_p2_ready: bool = False
+    loaded_p2_model_name: str | None = None
+    loaded_p2_model_sha256: str | None = None
+    ml_p2_diagnostic: str | None = None
 
 
 class ApiMetadataResponse(BaseModel):
@@ -58,8 +62,11 @@ class ApiMetadataResponse(BaseModel):
     max_brute_force_nodes: int
     package_versions: dict[str, str]
     frozen_ml_model_name: str | None
-    frozen_ml_model_sha256: str | None
+    frozen_ml_model_sha256: str | None = None
     ml_feature_schema_version: str
     ml_ready: bool
-    gate5_training_summary: dict[str, object] | None
+    frozen_p2_ml_model_name: str | None = None
+    frozen_p2_ml_model_sha256: str | None = None
+    ml_p2_ready: bool = False
+    gate5_training_summary: dict[str, object] | None = None
     gate6_benchmark_conclusion: str

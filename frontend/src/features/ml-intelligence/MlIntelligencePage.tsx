@@ -20,6 +20,7 @@ import {
   fmtMs,
   fmtNum,
   generateDeterministicCandidates,
+  generateDeterministicP2Candidates,
   shortHash,
 } from "../../utils/format";
 
@@ -43,6 +44,7 @@ export function MlIntelligencePage() {
     setRoute,
   } = useAppState();
 
+  const [qaoaDepth, setQaoaDepth] = useState<1 | 2>(1);
   const [familyOverride, setFamilyOverride] = useState<GraphFamily>(
     selectedFamily ?? "cycle",
   );
@@ -84,11 +86,14 @@ export function MlIntelligencePage() {
     setBusy(true);
     setError(null);
     try {
-      const candidates = generateDeterministicCandidates(candidateCount, candidateSeed);
+      const candidates =
+        qaoaDepth === 2
+          ? generateDeterministicP2Candidates(candidateCount, candidateSeed)
+          : generateDeterministicCandidates(candidateCount, candidateSeed);
       const res = await api.rankCandidates({
         graph: canonicalToGraphInput(selectedGraph.graph),
         graph_family: effectiveFamily,
-        p: 1,
+        p: qaoaDepth,
         candidates,
       });
       setMlResult(res);
@@ -143,6 +148,19 @@ export function MlIntelligencePage() {
           </div>
           <div className="form-grid" style={{ gridTemplateColumns: "1fr" }}>
             <div className="field">
+              <label htmlFor="ml-depth">Surrogate Model Depth (p)</label>
+              <select
+                id="ml-depth"
+                value={qaoaDepth}
+                onChange={(e) => setQaoaDepth(Number(e.target.value) === 2 ? 2 : 1)}
+              >
+                <option value={1}>p = 1 (ExtraTrees Gate 5 · 2D)</option>
+                <option value={2} disabled={!health.ml_p2_ready}>
+                  p = 2 (ExtraTrees Gate 10 · 4D){health.ml_p2_ready ? "" : " — unavailable"}
+                </option>
+              </select>
+            </div>
+            <div className="field">
               <label htmlFor="ml-family">Graph Family (Encoder Feature)</label>
               <select
                 id="ml-family"
@@ -195,9 +213,15 @@ export function MlIntelligencePage() {
           </div>
 
           <div style={{ marginTop: 16, borderTop: "1px solid var(--border-subtle)", paddingTop: 12, fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>
-            <div className="mono">Model: {health.loaded_model_name}</div>
-            <div className="mono">SHA-256: {shortHash(health.loaded_model_sha256, 20)}</div>
-            <div className="mono">Feature schema: {meta?.ml_feature_schema_version ?? "1.0.0"} (17 numeric + family)</div>
+            <div className="mono">
+              Model: {qaoaDepth === 2 ? (health.loaded_p2_model_name ?? "extra_trees_p2") : health.loaded_model_name}
+            </div>
+            <div className="mono">
+              SHA-256: {shortHash(qaoaDepth === 2 ? health.loaded_p2_model_sha256 : health.loaded_model_sha256, 20)}
+            </div>
+            <div className="mono">
+              Feature schema: {qaoaDepth === 2 ? "2.0.0 (18 numeric + family)" : `${meta?.ml_feature_schema_version ?? "1.0.0"} (17 numeric + family)`}
+            </div>
             <div style={{ marginTop: 6 }}>
               Trained on {meta?.gate5_training_summary?.n_unique_graphs ?? "N/A"} graphs /{" "}
               {meta?.gate5_training_summary?.n_evaluations ?? "N/A"} real ideal evaluations.

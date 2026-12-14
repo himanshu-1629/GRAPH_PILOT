@@ -29,6 +29,7 @@ export function QuantumLabPage() {
     setRoute,
   } = useAppState();
 
+  const [qaoaDepth, setQaoaDepth] = useState<1 | 2>(1);
   const [mode, setMode] = useState<SimulationMode>("ideal");
   const [shots, setShots] = useState(1024);
   const [seed, setSeed] = useState(42);
@@ -58,7 +59,7 @@ export function QuantumLabPage() {
     try {
       const res = await api.optimizeQaoa({
         graph: graphInput,
-        p: 1,
+        p: qaoaDepth,
         mode,
         shots: mode === "sampled" ? shots : null,
         seed,
@@ -110,13 +111,24 @@ export function QuantumLabPage() {
         <section className="panel">
           <div className="panel-header">
             <h2 className="panel-title">Run Configuration</h2>
-            <span className="badge">p=1 only</span>
+            <span className="badge">p={qaoaDepth}</span>
           </div>
           <div style={{ fontSize: "var(--text-xs)", color: "var(--text-muted)", marginBottom: 12 }} className="mono">
             {selectedGraph.graph.name} · {selectedGraph.graph.n_nodes} nodes · {selectedGraph.graph.n_edges} edges · ID {shortHash(selectedGraph.graph_id, 10)}
           </div>
 
           <div className="form-grid" style={{ gridTemplateColumns: "1fr" }}>
+            <div className="field">
+              <label htmlFor="qaoa-depth">QAOA Depth (p)</label>
+              <select
+                id="qaoa-depth"
+                value={qaoaDepth}
+                onChange={(e) => setQaoaDepth(Number(e.target.value) === 2 ? 2 : 1)}
+              >
+                <option value={1}>p = 1 (2 parameters: γ₁, β₁)</option>
+                <option value={2}>p = 2 (4 parameters: γ₁, β₁, γ₂, β₂)</option>
+              </select>
+            </div>
             <div className="field">
               <label htmlFor="qaoa-mode">Simulation Mode</label>
               <select
@@ -195,13 +207,14 @@ export function QuantumLabPage() {
         {/* Logical circuit schematic */}
         <section className="panel">
           <div className="panel-header">
-            <h2 className="panel-title">Logical p=1 QAOA Circuit Schematic</h2>
+            <h2 className="panel-title">Logical p={qaoaDepth} QAOA Circuit Schematic</h2>
             <span className="badge badge-emerald">Not hardware-transpiled</span>
           </div>
           <QaoaCircuitSvg
             graph={selectedGraph.graph}
-            gamma={activeQaoa?.final_gammas[0] ?? null}
-            beta={activeQaoa?.final_betas[0] ?? null}
+            p={activeQaoa ? (activeQaoa.p === 2 ? 2 : 1) : qaoaDepth}
+            gammas={activeQaoa?.final_gammas}
+            betas={activeQaoa?.final_betas}
           />
           {activeQaoa && (
             <div className="mono" style={{ marginTop: 10, fontSize: "var(--text-xs)", color: "var(--text-secondary)" }}>

@@ -18,7 +18,7 @@ from graphpilot.api.schemas.graph import GraphInput, NodeIdType
 
 class QaoaOptimizeRequest(StrictInputModel):
     graph: GraphInput
-    p: Literal[1] = Field(default=1, description="QAOA depth (strictly p=1 in this version).")
+    p: Literal[1, 2] = Field(default=1, description="QAOA depth (1 or 2).")
     mode: SimulationModeLiteral = Field(
         default="ideal",
         description="'ideal' exact statevector expectation or 'sampled' Aer finite-shot counts.",

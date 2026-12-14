@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.0.0",
+  "qaoa_p": 2,
+  "seed": 42,
+  "n_total_records": 7680,
+  "split_graph_counts": {
+    "train": 36,
+    "val": 12,
+    "test": 12
+  },
+  "split_row_counts": {
+    "train": 4608,
+    "val": 1536,
+    "test": 1536
+  },
+  "selected_model_by_val_rmse": "random_forest",
+  "models": {
+    "dummy_mean": {
+      "artifact_path": "data/ml_p2_artifacts/models/dummy_mean_p2.joblib",
+      "artifact_sha256": "2cf89cf90011fe60f226e9e03e75e3cc35f223169a07b7ca99108aa03a1afaf7",
+      "hyperparameters": {
+        "strategy": "mean"
+      },
+      "val_metrics": {
+        "n_rows": 1536,
+        "n_graphs": 12,
+        "mae": 0.03442176801646037,
+        "rmse": 0.05256164983573668,
+        "r2": -0.0037156828670830144,
+        "spearman_overall": null,
+        "mean_per_graph_spearman": null,
+        "top1_regret_mean": 0.20316292929045832,
+        "top5_regret_mean": 0.13049864987468077,
+        "best_in_top1_rate": 0.0,
+        "best_in_top5_rate": 0.0
+      },
+      "test_metrics": {
+        "n_rows": 1536,
+        "n_graphs": 12,
+        "mae": 0.04546704020593814,
+        "rmse": 0.06830575841119671,
+        "r2": -0.00013947644844147788,
+        "spearman_overall": null,
+        "mean_per_graph_spearman": null,
+        "top1_regret_mean": 0.1831096803513396,
+        "top5_regret_mean": 0.11756670242547941,
+        "best_in_top1_rate": 0.0,
+        "best_in_top5_rate": 0.0
+      }
+    },
+    "random_forest": {
+      "artifact_path": "data/ml_p2_artifacts/models/random_forest_p2.joblib",
+      "artifact_sha256": "15686b210ae5a51f12a38ba9b08990ccec0020f73d7474054ac2ba9641bc3029",
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "random_state": 42
+      },
+      "val_metrics": {
+        "n_rows": 1536,
+        "n_graphs": 12,
+        "mae": 0.026819926799942367,
+        "rmse": 0.038744117034924884,
+        "r2": 0.45463875994106717,
+        "spearman_overall": 0.35824286227453545,
+        "mean_per_graph_spearman": 0.3528991561374595,
+        "top1_regret_mean": 0.0,
+        "top5_regret_mean": 0.0,
+        "best_in_top1_rate": 1.0,
+        "best_in_top5_rate": 1.0
+      },
+      "test_metrics": {
+        "n_rows": 1536,
+        "n_graphs": 12,
+        "mae": 0.026716408707986073,
+        "rmse": 0.04082741880255911,
+        "r2": 0.6426862065749448,
+        "spearman_overall": 0.6238396096609369,
+        "mean_per_graph_spearman": 0.5698728293047671,
+        "top1_regret_mean": 0.006595978274693585,
+        "top5_regret_mean": 0.00310751204015459,
+        "best_in_top1_rate": 0.8333333333333334,
+        "best_in_top5_rate": 0.8333333333333334
+      }
+    },
+    "extra_trees": {
+      "artifact_path": "data/ml_p2_artifacts/models/extra_trees_p2.joblib",
+      "artifact_sha256": "8293caa7dd4e9a9275a413a3f38f33caa06162d2193881674434027d8f687475",
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "random_state": 42
+      },
+      "val_metrics": {
+        "n_rows": 1536,
+        "n_graphs": 12,
+        "mae": 0.027841913639133464,
+        "rmse": 0.040811620032167754,
+        "r2": 0.3948815400775627,
+        "spearman_overall": 0.3458918971292272,
+        "mean_per_graph_spearman": 0.3291459706708173,
+        "top1_regret_mean": 0.0,
+        "top5_regret_mean": 0.0,
+        "best_in_top1_rate": 1.0,
+        "best_in_top5_rate": 1.0
+      },
+      "test_metrics": {
+        "n_rows": 1536,
+        "n_graphs": 12,
+        "mae": 0.024869374832233507,
+        "rmse": 0.03763914367520854,
+        "r2": 0.696313558499348,
+        "spearman_overall": 0.6308328467826193,
+        "mean_per_graph_spearman": 0.5832446362082645,
+        "top1_regret_mean": 0.0031583963117724025,
+        "top5_regret_mean": 0.00310751204015459,
+        "best_in_top1_rate": 0.8333333333333334,
+        "best_in_top5_rate": 0.8333333333333334
+      }
+    }
+  }
+}
