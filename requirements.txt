@@ -1,0 +1,10 @@
+qiskit==2.6.3
+qiskit-aer==0.18.4
+numpy==2.5.5
+scipy==1.18.1
+networkx==3.7
+scikit-learn==1.10.0
+joblib==1.6.0
+fastapi==0.168.0
+pydantic==2.14.4
+uvicorn==0.56.0
